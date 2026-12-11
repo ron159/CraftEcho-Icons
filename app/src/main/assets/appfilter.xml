@@ -8302,6 +8302,9 @@
     <item component="ComponentInfo{com.carriez.flutter_hbb/com.carriez.flutter_hbb.MainActivity}" drawable="icon_rustdesk" />
 
     <!--Meerkat Reader-->
+    <item component="ComponentInfo{com.meerkatreader.app/com.capyreader.app.MainActivity}" drawable="icon_meerkat_reader" />
+    <item component="ComponentInfo{com.meerkatreader.app.debug/com.capyreader.app.MainActivity}" drawable="icon_meerkat_reader" />
+    <item component="ComponentInfo{com.meerkatreader.app.nightly/com.capyreader.app.MainActivity}" drawable="icon_meerkat_reader" />
     <item component="ComponentInfo{com.capyreader.app/com.capyreader.app.MainActivity}" drawable="icon_meerkat_reader" />
     <item component="ComponentInfo{com.capyreader.app.debug/com.capyreader.app.MainActivity}" drawable="icon_meerkat_reader" />
     <item component="ComponentInfo{com.capyreader.app.nightly/com.capyreader.app.MainActivity}" drawable="icon_meerkat_reader" />

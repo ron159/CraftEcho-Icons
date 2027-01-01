@@ -2,6 +2,6 @@
 
 object MyApp {
     const val appId = "com.bytemyth.craftecho.icons"
-    const val version = 27
-    const val versionName = "1.0.26"
+    const val version = 30
+    const val versionName = "1.0.29"
 }

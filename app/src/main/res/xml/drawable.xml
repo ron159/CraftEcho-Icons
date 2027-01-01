@@ -5847,4 +5847,7 @@
     <item name="最会买" drawable="icon_zuihuimai" />
     <item name="极简汇率" drawable="icon_xcurrency" />
     <item name="Orca" drawable="icon_orca" />
+    <item name="Play Console" drawable="icon_play_console" />
+    <item name="OPPO OS 众测" drawable="icon_oppo_os_test" />
+    <item name="ThinkRiderTools" drawable="icon_thinkridertools" />
 </resources>

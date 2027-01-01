@@ -8610,4 +8610,13 @@
 
     <!--Orca-->
     <item component="ComponentInfo{dev.orca.app/dev.orca.app.MainActivity}" drawable="icon_orca" />
+
+    <!--Play Console-->
+    <item component="ComponentInfo{com.google.android.apps.playconsole/com.google.android.apps.play.console.mobile.MainActivity}" drawable="icon_play_console" />
+
+    <!--OPPO OS 众测-->
+    <item component="ComponentInfo{com.oplus.logtrial/com.heytap.ocsp.client.common.activity.SplashAliasActivity}" drawable="icon_oppo_os_test" />
+
+    <!--ThinkRiderTools-->
+    <item component="ComponentInfo{com.zhixingpai.thinkridertools/com.zhixingpai.thinkridertools.ServiceActivity}" drawable="icon_thinkridertools" />
 </resources>

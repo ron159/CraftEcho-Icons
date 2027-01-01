@@ -5847,6 +5847,25 @@
     <item name="最会买" drawable="icon_zuihuimai" />
     <item name="极简汇率" drawable="icon_xcurrency" />
     <item name="Orca" drawable="icon_orca" />
+    <item name="Super Productivity" drawable="icon_super_productivity" />
+    <item name="Sorex" drawable="icon_sorex" />
+    <item name="XStreaming" drawable="icon_xstreaming" />
+    <item name="MoviePilot" drawable="icon_moviepilot" />
+    <item name="Hermes Agent" drawable="icon_hermes" />
+    <item name="Antigravity Mobile" drawable="icon_antigravity" />
+    <item name="iDroid" drawable="icon_idroid" />
+    <item name="ZenConverter" drawable="icon_zenconverter" />
+    <item name="Gambonanza" drawable="icon_gambonanza" />
+    <item name="Discounty" drawable="icon_discounty" />
+    <item name="Kingdom Rush 6: Genesis" drawable="icon_kingdom_rush_genesis" />
+    <item name="Slots &amp; Daggers" drawable="icon_slots_and_daggers" />
+    <item name="Deep Rock Galactic: Survivor" drawable="icon_drg_survivor" />
+    <item name="Bad North" drawable="icon_bad_north" />
+    <item name="Terraria" drawable="icon_terraria" />
+    <item name="崩溃大陆 2" drawable="icon_crashlands_2" />
+    <item name="PixelBoard" drawable="icon_pixelboard" />
+    <item name="APTV" drawable="icon_aptv" />
+    <item name="Playgama" drawable="icon_playgama" />
     <item name="Play Console" drawable="icon_play_console" />
     <item name="OPPO OS 众测" drawable="icon_oppo_os_test" />
     <item name="ThinkRiderTools" drawable="icon_thinkridertools" />

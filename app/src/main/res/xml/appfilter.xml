@@ -8595,6 +8595,7 @@
     <item component="ComponentInfo{com.t3tools.t3code.native.experimental/com.t3tools.t3code.native.experimental.MainActivity}" drawable="icon_t3_code" />
 
     <!--Dawarich-->
+    <item component="ComponentInfo{app.dawarich.Dawarich/app.dawarich.Dawarich.MainActivity}" drawable="icon_dawarich" />
     <item component="ComponentInfo{com.sunstep.travel/com.sunstep.travel.MainActivity}" drawable="icon_dawarich" />
     <item component="ComponentInfo{com.sunstep.travel.foss/com.sunstep.travel.MainActivity}" drawable="icon_dawarich" />
     <item component="ComponentInfo{com.sunstep.dawarich/com.sunstep.dawarich.MainActivity}" drawable="icon_dawarich" />
@@ -8610,6 +8611,51 @@
 
     <!--Orca-->
     <item component="ComponentInfo{dev.orca.app/dev.orca.app.MainActivity}" drawable="icon_orca" />
+
+    <!--Super Productivity-->
+    <item component="ComponentInfo{com.superproductivity.superproductivity/com.superproductivity.superproductivity.FullscreenActivity}" drawable="icon_super_productivity" />
+
+    <!--Sorex-->
+    <item component="ComponentInfo{io.github.ron159.sorex/io.github.ron159.sorex.MainActivity}" drawable="icon_sorex" />
+
+    <!--XStreaming-->
+    <item component="ComponentInfo{com.xstreaming/com.xstreaming.MainActivity}" drawable="icon_xstreaming" />
+
+    <!--MoviePilot-->
+    <item component="ComponentInfo{com.moviepilot.app/com.moviepilot.app.MainActivity}" drawable="icon_moviepilot" />
+
+    <!--Hermes Agent-->
+    <item component="ComponentInfo{ai.nousresearch.hermes.mobile/ai.nousresearch.hermes.mobile.LauncherOriginal}" drawable="icon_hermes" />
+
+    <!--Antigravity Mobile-->
+    <item component="ComponentInfo{com.google.android.apps.antigravity/com.google.android.apps.antigravity.mobile.MobileMainActivity}" drawable="icon_antigravity" />
+
+    <!--iDroid-->
+    <item component="ComponentInfo{dev.idroid.panel/dev.idroid.panel.MainActivity}" drawable="icon_idroid" />
+
+    <!--ZenConverter-->
+    <item component="ComponentInfo{org.zenconverter.app/org.zenconverter.app.MainActivity}" drawable="icon_zenconverter" />
+
+    <!--Bad North-->
+    <item component="ComponentInfo{com.PlausibleConcept.BadNorthFull/com.unity3d.player.UnityPlayerActivity}" drawable="icon_bad_north" />
+
+    <!--Terraria-->
+    <item component="ComponentInfo{com.and.games505.TerrariaPaid/com.unity3d.player.UnityPlayerActivity}" drawable="icon_terraria" />
+
+    <!--PixelBoard-->
+    <item component="ComponentInfo{com.akshaykadam.pixelboard/com.google.android.libraries.inputmethod.launcher.LauncherActivity}" drawable="icon_pixelboard" />
+
+    <!--APTV-->
+    <item component="ComponentInfo{com.kimen.aptvpro/com.aptv.android.LauncherDefault}" drawable="icon_aptv" />
+
+    <!--Deep Rock Galactic: Survivor-->
+    <item component="ComponentInfo{com.ghostshippublishing.deeprockgalacticsurvivor/com.ghostshippublishing.deeprockgalacticsurvivor.UnityAndroidActivity}" drawable="icon_drg_survivor" />
+
+    <!--Discounty-->
+    <item component="ComponentInfo{com.snapbreak.discounty/com.unity3d.player.UnityPlayerActivity}" drawable="icon_discounty" />
+
+    <!--Playgama-->
+    <item component="ComponentInfo{com.playgama.twa/com.playgama.twa.presentation.MainActivity}" drawable="icon_playgama" />
 
     <!--Play Console-->
     <item component="ComponentInfo{com.google.android.apps.playconsole/com.google.android.apps.play.console.mobile.MainActivity}" drawable="icon_play_console" />

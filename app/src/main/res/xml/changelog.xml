@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <version title="v1.0.30" />
+    <item text="Restored missing icons and their launcher mappings." />
     <version title="v1.0.29" />
     <item text="Added icons and launcher matching for Play Console, OPPO OS 众测, and ThinkRiderTools." />
     <item text="Redrew the Windy icon." />
+    <version title="v1.0.28" />
+    <item text="Added the Playgama icon and redrew the Dawarich icon." />
+    <item text="Added launcher matching for the official Dawarich Android app." />
+    <version title="v1.0.27" />
+    <item text="Redrew the ChatGPT icon and added the APTV icon." />
+    <item text="Fixed launcher matching for Discounty and Deep Rock Galactic: Survivor." />
     <version title="v1.0.26" />
     <item text="Added Meerkat Reader package mappings (com.meerkatreader.app, debug, nightly)" />
     <version title="v1.0.25" />
